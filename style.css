@@ -1,0 +1,102 @@
+/* RESET */
+figure {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(225deg, #fff6da 24.96%, #ffd8c4 99.61%);
+}
+
+.innercontainer {
+  padding-left: 120px;
+  margin-right: 120px;
+}
+
+header {
+  padding: 0 120px;
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #222;
+}
+
+.menu-links-list {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+
+  a {
+    text-decoration: none;
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 1rem;
+    color: #222;
+  }
+}
+
+.menu-icons-list {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  color: #222;
+}
+
+.hero {
+  display: flex;
+  padding: 60px 120px;
+
+  align-items: center;
+
+  color: #222;
+
+  h1 {
+    font-family: "Petrona", serif;
+    font-size: 80px;
+    line-height: 75px;
+    /* font-size: 120px;
+    line-height: 110px; */
+    margin-bottom: 32px;
+  }
+
+  .hero-text-mixmatch {
+    font-family: "Roboto flex", sans-serif;
+    font-weight: 200;
+    font-size: 24px;
+    line-height: 24px;
+    /* font-size: 30px; */
+
+    margin-bottom: 8px;
+  }
+
+  .hero-text-under {
+    font-family: "Roboto flex", sans-serif;
+    font-weight: 200;
+    font-size: 24px;
+    line-height: 24px;
+    /* font-size: 30px; */
+    color: #000;
+    opacity: 50%;
+
+    margin-bottom: 56px;
+  }
+
+  .hero-text-cta {
+    font-family: "Roboto flex", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    /* font-size: 30px; */
+    text-decoration: underline;
+    color: #222;
+  }
+
+  img {
+    height: 500px;
+    width: auto;
+  }
+}
